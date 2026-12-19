@@ -1,0 +1,4 @@
+# 交接工作插件：在 Web/Desktop profile 中向 AI 暴露 session_create 工具。
+- insert:
+    - id: handoff-work-plugin
+      name: dsh-handoff-work-plugin

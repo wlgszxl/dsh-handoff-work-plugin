@@ -1,0 +1,46 @@
+{
+  "name": "dsh-handoff-work-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "交接工作插件：让 AI 在原会话所在工作区新建普通会话，继承原会话模型参数，按交接规范命名，并投递交接内容。",
+  "type": "module",
+  "license": "MIT",
+  "author": "wlgszxl",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wlgszxl/dsh-handoff-work-plugin.git"
+  },
+  "homepage": "https://github.com/wlgszxl/dsh-handoff-work-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/wlgszxl/dsh-handoff-work-plugin/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "handoff"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

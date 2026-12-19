@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Handoff work plugin",
+    "description": "Lets an agent create a new ordinary session in the caller's workspace, inherit the caller's model selection, name it by the numbered handoff convention, and deliver the handoff as its first message."
+  }
+}
